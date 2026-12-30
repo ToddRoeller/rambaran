@@ -1,16 +1,14 @@
 # Valley Medicare Group
-Static, responsive site for Jess Rambaran / Valley Medicare Group, LLC. No build step. GitHub Pages can publish the default branch from the repository root.
+Static, responsive site for Jess Rambaran / Valley Medicare Group, LLC. GitHub Pages publishes the main branch from the repository root.
 
 ## Pages
 - index.html — branded home and Medicare coverage overview
-- contact.html — consultation and contact options
-- privacy-policy.html — privacy and mobile consent
-- sms-terms.html — SMS terms
-- help.html — contact, help, and opt-out support
+- contact.html — embedded Jotform agency intake and support contact
+- privacy-policy.html — information collection, privacy and mobile consent
+- sms-terms.html — SMS terms and conditions
+- help.html — help and opt-out support
 
-## SMS registration
-Designed around [RingCentral's SMS registration guidance](https://support.ringcentral.com/sms-registration.html) and the existing Valley Medicare Group site's non-promotional SMS program. The contact form has an optional, unchecked SMS-only opt-in, with message categories, fees, frequency, STOP/HELP, no purchase requirement, and linked legal policies. Privacy and SMS terms appear on all page footers.
+## Intake and SMS registration
+The agency's Jotform is https://form.jotform.com/263631121397152. It retains four optional, initially unchecked communication and policy checkboxes. Form submission and SMS consent must be distinct: the agency must record affirmative SMS selection and not text someone solely because a form was submitted or call consent was selected. Confirm the Jotform consent copy matches the published policies, the actual registered use case, and applicable Medicare/insurance marketing requirements before submitting to RingCentral. The policies describe account notifications, customer care, and permitted marketing messaging. The site includes optional consent, opt-out/help instructions, frequency and rates, mobile-data safeguards, and linked policies. See [RingCentral's SMS registration guidance](https://support.ringcentral.com/sms-registration.html). 
 
-**Form mechanism:** The static email form opens an email draft to the public business address; the visitor must explicitly send the draft, which includes the SMS consent choice and timestamp if checked. Nothing is transmitted when merely filling out the form. The direct link to the [existing public contact form](https://valleymedicaregroup.com/contact) provides an online submission alternative. For direct submissions from this website, configure an agency-controlled form service (for example, a separate Jotform) that persists opt-in details; do not reuse another agency's form. Confirm the consent flow in the registration matches actual business practice.
-
-Business details and brand palette taken from the [existing agency website](https://valleymedicaregroup.com/), including its public valley illustration. The hero uses the original externally hosted illustration. Confirm the business's legal name, use case, operational data practices and applicable Medicare/insurance marketing rules before submitting for approval. No guarantee of carrier approval.
+Business details and brand palette taken from the existing agency website, https://valleymedicaregroup.com/. The intake form is hosted by Jotform; verify the submission notification destination and consent records in the agency's Jotform account. No test submission has been sent and approval is not guaranteed.
