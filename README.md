@@ -1,5 +1,5 @@
 # Valley Medicare Group
-Static, responsive site for Jess Rambaran / Valley Medicare Group, LLC. GitHub Pages publishes the main branch from the repository root.
+Static, responsive site for Jess Rambaran / Valley Medicare Group. GitHub Pages publishes the main branch from the repository root.
 
 ## Pages
 - index.html — branded home and Medicare coverage overview
